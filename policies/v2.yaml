@@ -1,0 +1,9 @@
+policy_id: "REFUND-001"
+policy_name: "Standard Refund Policy"
+version: 2
+status: "active"
+effective_from: "2026-11-01"
+effective_until: null
+eligibility_window_days: 14
+refund_allowed: true
+calculation: "calendar_days"

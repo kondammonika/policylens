@@ -1,0 +1,30 @@
+
+- data_id: D01
+  purchase_date: "2026-11-01"
+  request_date: "2026-11-06"
+  expected_decision: "APPROVED"
+
+- data_id: D02
+  purchase_date: "2026-11-01"
+  request_date: "2026-11-15"
+  expected_decision: "APPROVED"
+
+- data_id: D03
+  purchase_date: "2026-11-01"
+  request_date: "2026-11-16"
+  expected_decision: "REJECTED"
+
+- data_id: D04
+  purchase_date: "2026-11-01"
+  request_date: "2026-11-21"
+  expected_decision: "REJECTED"
+
+- data_id: D05
+  purchase_date: "2026-11-01"
+  request_date: "2026-11-01"
+  expected_decision: "APPROVED"
+
+- data_id: D06
+  purchase_date: "2026-11-10"
+  request_date: "2026-11-05"
+  expected_decision: "REJECTED"
