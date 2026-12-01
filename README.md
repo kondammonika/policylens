@@ -30,16 +30,16 @@ PolicyLens AI addresses this challenge through version-aware policy validation a
 
 ## 4. Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| Python 3.14 | Core framework development |
-| PyYAML | Loading YAML policy definitions |
-| pytest | Automated test execution |
-| Git | Source-code version control |
-| GitHub | Repository and source-code management |
-| Jenkins | Continuous Integration |
-| JUnit XML | Test result reporting |
-| VS Code | Development environment |
+| Technology            | Purpose |
+|---                    |---|
+| Python 3.14           | Core framework development |
+| PyYAML                | Loading YAML policy definitions |
+| pytest                | Automated test execution |
+| Git                   | Source-code version control |
+| GitHub                | Repository and source-code management |
+| Jenkins               | Continuous Integration |
+| JUnit XML             | Test result reporting |
+| VS Code               | Development environment |
 
 ## 5. Project Architecture
 
@@ -88,7 +88,7 @@ The framework validates whether the correct policy version and eligibility rules
 
 ## 7. Repository Structure
 
-```text
+
 policylens-ai/
 │
 ├── policies/
@@ -114,7 +114,6 @@ policylens-ai/
 ├── PROJECT_REQUIREMENTS.md
 ├── README.md
 └── requirements.txt
-```
 
 Generated reports are produced during execution and are not necessarily committed to the repository.
 
@@ -165,51 +164,44 @@ The framework uses pytest to validate policy configurations and refund evaluatio
 
 ### Clone the Repository
 
-```bash
+
 git clone https://github.com/kondammonika/policylens-ai.git
 
 cd policylens-ai
-```
+
 
 ### Create a Virtual Environment
 
-```bash
 py -3.14 -m venv .venv
-```
+
 
 ### Activate the Virtual Environment
 
 For Windows Command Prompt:
 
-```bash
 .venv\Scripts\activate
-```
+
 
 For Windows PowerShell:
 
-```powershell
 .\.venv\Scripts\Activate.ps1
-```
+
 
 ### Install Dependencies
 
-```bash
+
 python -m pip install -r requirements.txt
-```
+
 
 ## 10. Running the Framework
 
 ### Execute Automated Tests
 
-```bash
 python -m pytest -v
-```
 
 ### Execute Refund Evaluation
 
-```bash
 python -m src.run_refund
-```
 
 The framework processes the configured policy definitions and test data and produces evaluation results.
 
