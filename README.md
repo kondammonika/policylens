@@ -1,10 +1,10 @@
-# PolicyLens AI
+# PolicyLens
 
 ### Version-Aware Policy Validation and Regression Testing Framework
 
 ## 1. Project Overview
 
-PolicyLens AI is a Python-based quality engineering framework designed to validate versioned business policies, evaluate refund eligibility, and identify policy-related regressions.
+PolicyLens is a Python-based quality engineering framework designed to validate versioned business policies, evaluate refund eligibility, and identify policy-related regressions.
 
 The project uses a customer refund policy scenario to demonstrate how changes in business rules can affect application behavior.
 
@@ -16,7 +16,7 @@ Business policies frequently change over time. When applications continue using 
 
 Traditional functional testing may not adequately detect issues caused by policy version changes, effective dates, eligibility boundaries, or conflicting policy definitions.
 
-PolicyLens AI addresses this challenge through version-aware policy validation and automated regression testing.
+PolicyLens  addresses this challenge through version-aware policy validation and automated regression testing.
 
 ## 3. Project Objectives
 
@@ -43,7 +43,7 @@ PolicyLens AI addresses this challenge through version-aware policy validation a
 
 ## 5. Project Architecture
 
-PolicyLens AI follows a modular architecture that separates policy loading, policy validation, refund evaluation, report comparison, and automated testing.
+PolicyLens follows a modular architecture that separates policy loading, policy validation, refund evaluation, report comparison, and automated testing.
 
 ### Main Components
 
@@ -89,7 +89,7 @@ The framework validates whether the correct policy version and eligibility rules
 ## 7. Repository Structure
 
 
-policylens-ai/
+policylens/
 │
 ├── policies/
 │   └── YAML policy definitions
@@ -207,7 +207,7 @@ The framework processes the configured policy definitions and test data and prod
 
 ## 11. Jenkins CI Integration
 
-PolicyLens AI is integrated with Jenkins through a pipeline maintained in the repository as `JenkinsFile`.
+PolicyLens is integrated with Jenkins through a pipeline maintained in the repository as `JenkinsFile`.
 
 ### CI Pipeline Stages
 
@@ -234,7 +234,7 @@ The pipeline is configured to retrieve its definition from the GitHub repository
 
 The current implementation focuses on deterministic, version-aware policy validation, refund evaluation, automated testing, regression report comparison, and CI integration.
 
-It provides a foundation for testing policy-driven AI applications.
+It provides a foundation for testing policy-driven applications.
 
 A live LLM or RAG application and automated semantic evaluation of AI-generated responses are not currently part of the implemented framework.
 
@@ -247,11 +247,11 @@ Potential future enhancements include:
 - LLM evaluation using DeepEval and Ragas.
 - Semantic comparison of AI-generated answers against policy context.
 - Impact-based test selection when policies change.
-- API integration for end-to-end AI application testing.
+- API integration for end-to-end application testing.
 
 ## 14. Project Outcomes
 
-PolicyLens AI demonstrates practical quality engineering capabilities through:
+PolicyLens demonstrates practical quality engineering capabilities through:
 
 - Python-based automation framework development.
 - YAML policy management and validation.
@@ -264,9 +264,9 @@ PolicyLens AI demonstrates practical quality engineering capabilities through:
 
 ## 15. Repository
 
-**GitHub:** https://github.com/kondammonika/policylens-ai
+**GitHub:** https://github.com/kondammonika/policylens
 
-**Project Name:** PolicyLens AI
+**Project Name:** PolicyLens
 
 **Category:** Quality Engineering / Test Automation
 
