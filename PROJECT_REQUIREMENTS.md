@@ -1,12 +1,12 @@
- # PolicyLens AI
+ # PolicyLens
 
 ## 1. Problem Statement
 
-AI applications may return outdated or incorrect answers after business policies change. Traditional API tests may pass even when an AI response is factually incorrect.
+AI applications may return outdated or incorrect answers after business policies change. Traditional API tests may pass even when a response is factually incorrect.
 
 ## 2. Project Objective
 
-Build an AI quality engineering platform that tests policy-driven AI applications and detects quality regressions before release.
+Build a quality engineering platform that tests policy-driven applications and detects quality regressions before release.
 
 ## 3. Functional Requirements
 
