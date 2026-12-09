@@ -165,7 +165,7 @@ The framework uses pytest to validate policy configurations and refund evaluatio
 ### Clone the Repository
 
 
-git clone https://github.com/kondammonika/policylens-ai.git
+git clone https://github.com/kondammonika/policylens.git
 
 cd policylens-ai
 
